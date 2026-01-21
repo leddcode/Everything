@@ -5,19 +5,19 @@ An exhaustive list of the most significant AI tools, models, and frameworks avai
 ## 🧠 Foundation Models (LLMs) & Chatbots
 
 ### 🇺🇸 US Giants
-*   [**ChatGPT (GPT-4o)**](https://chat.openai.com/) - OpenAI's flagship conversational AI.
-*   [**Claude 3.5 (Sonnet/Opus)**](https://claude.ai/) - Anthropic's state-of-the-art reasoning models.
-*   [**Gemini 1.5 Pro**](https://gemini.google.com/) - Google's multimodal model with massive context window.
-*   [**Llama 3.1/3.2**](https://llama.meta.com/) - Meta's industry-leading open-weights model.
-*   [**Grok-2/3**](https://x.ai/) - xAI's real-time integrated model on X.
+*   [**ChatGPT**](https://chat.openai.com/) - OpenAI's flagship conversational AI.
+*   [**Claude**](https://claude.ai/) - Anthropic's state-of-the-art reasoning models.
+*   [**Gemini**](https://gemini.google.com/) - Google's multimodal model with massive context window.
+*   [**Llama**](https://llama.meta.com/) - Meta's industry-leading open-weights model.
+*   [**Grok**](https://x.ai/) - xAI's real-time integrated model on X.
 
 ### 🇨🇳 Global & Emerging Models
-*   [**DeepSeek (R1/V3)**](https://www.deepseek.com/) - Extremely efficient, low-cost reasoning models from China.
-*   [**Alibaba Qwen 2.5**](https://github.com/QwenLM/Qwen2.5) - Leading open-source models for coding and mathematics.
-*   [**Mistral / Pixtral**](https://mistral.ai/) - High-performance European open-weight models.
-*   [**01.AI Yi**](https://01.ai/) - Dr. Kai-Fu Lee's startup producing top-tier base models.
-*   [**Baidu Ernie Bot**](https://yiyan.baidu.com/) - One of China's earliest and most robust LLMs.
-*   [**Tencent Hunyuan**](https://hunyuan.tencent.com/) - Tencent's full-stack LLM for enterprise applications.
+*   [**DeepSeek**](https://www.deepseek.com/) - Extremely efficient, low-cost reasoning models from China.
+*   [**Qwen**](https://github.com/QwenLM/Qwen2.5) - Leading open-source models for coding and mathematics.
+*   [**Mistral**](https://mistral.ai/) - High-performance European open-weight models.
+*   [**01.AI**](https://01.ai/) - Dr. Kai-Fu Lee's startup producing top-tier base models.
+*   [**Baidu Ernie**](https://yiyan.baidu.com/) - One of China's earliest and most robust LLMs.
+*   [**Tencent**](https://hunyuan.tencent.com/) - Tencent's full-stack LLM for enterprise applications.
 
 ## 💻 AI for Developers
 
