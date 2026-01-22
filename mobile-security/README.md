@@ -5,11 +5,11 @@ Mobile security involves assessing the security posture of mobile applications (
 ## 🤖 Android
 *   [**MobSF**](https://github.com/MobSF/Mobile-Security-Framework-MobSF) - Mobile Security Framework (MobSF) is an automated exam, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework.
 *   [**APKTool**](https://ibotpeaches.github.io/Apktool/) - A tool for reverse engineering 3rd party, closed, binary Android apps.
+*   [**Objection**](https://github.com/sensepost/objection) - A runtime mobile exploration toolkit, powered by Frida. Works on non-jailbroken devices.
 *   [**Drozer**](https://github.com/WithSecureLabs/drozer) - The leading security assessment framework for Android.
 *   [**Pidcat**](https://github.com/JakeWharton/pidcat) - Colored logcat script which only shows log entries for a specific application package.
 
 ## 🍎 iOS Specific
-*   [**Objection**](https://github.com/sensepost/objection) - A runtime mobile exploration toolkit, powered by Frida. Works on non-jailbroken devices.
 *   [**Checkra1n**](https://checkra.in/) - A community project to provide a high-quality semi-tethered jailbreak.
 *   [**Libimobiledevice**](https://libimobiledevice.org/) - A cross-platform protocol library to communicate with iOS devices natively.
 *   [**PlistEdit Pro**](https://www.fatcatsoftware.com/plisteditpro/) - Advanced property list editor for macOS.

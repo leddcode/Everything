@@ -40,3 +40,8 @@ Wordlists are essential for various security activities including password crack
 *   [**SQLi Payloads**](https://github.com/payloadbox/sql-injection-payload-list) - Comprehensive list of SQL injection payloads.
 *   [**LFI/RFI Payloads**](https://github.com/payloadbox/rfi-lfi-payload-list) - Remote/Local file inclusion payloads.
 *   [**NoSQLi Payloads**](https://github.com/payloadbox/nosql-injection-payload-list) - NoSQL injection payloads.
+
+## 🧪 Wordlists Generators
+*   [**Psudohash**](https://github.com/t3l3machus/psudohash) - Psudohash is a password list generator for orchestrating brute force attacks and cracking hashes.
+*   [**UnaLista**](https://github.com/leddcode/unalista) - Unalista is a flexible password generator for creating customizable wordlists.
+

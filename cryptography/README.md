@@ -8,6 +8,10 @@ Cryptography is the practice and study of techniques for secure communication in
 *   [**Xortool**](https://github.com/hellman/xortool) - A tool to analyze multi-byte XOR cipher.
 *   [**HashPump**](https://github.com/bwall/HashPump) - A tool to exploit the hash length extension attack in various hashing algorithms.
 
+## 🔐 Cracking Tools
+*   [**Hashcat**](https://hashcat.net/hashcat/) - The world's fastest password recovery tool, supporting 300+ different hash types.
+*   [**John the Ripper**](https://www.openwall.com/john/) - A fast password cracker, available for many different platforms.
+
 ## 📚 Libraries & Frameworks
 *   [**OpenSSL**](https://www.openssl.org/) - A robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols.
 *   [**PyCryptodome**](https://www.pycryptodome.org/) - A self-contained Python package of low-level cryptographic primitives.
